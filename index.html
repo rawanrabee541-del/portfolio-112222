@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitZone Pro - حوّل جسمك لماكينة</title>
+    <link rel="stylesheet" href="gym-styli.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Changa:wght@300;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- الهيدر -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-dumbbell"></i>
+                <h1>FitZone <span>Pro</span></h1>
+            </div>
+            <nav id="nav-menu">
+                <a href="#home">الرئيسية</a>
+                <a href="#calculator">حاسبتك</a>
+                <a href="#classes">الكلاسات</a>
+                <a href="#ai-plan">خطتك AI</a>
+                <a href="#shop">المتجر</a>
+                <a href="#membership">العضوية</a>
+            </nav>
+            <button id="menu-toggle" class="menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="glitch" data-text="STOP WISHING">STOP WISHING</h2>
+                <h2 class="glitch-main">START <span>DOING</span></h2>
+                <p>مش مجرد جيم. احنا مصنع أبطال. مدربين معتمدين، أجهزة عالمية، ونتايج مضمونة في 90 يوم</p>
+                <div class="hero-buttons">
+                    <a href="#membership" class="btn-primary"><i class="fas fa-bolt"></i> اشترك الآن</a>
+                    <a href="#calculator" class="btn-secondary">اعرف جسمك محتاج ايه</a>
+                </div>
+                <div class="hero-stats">
+                    <div><strong>+2000</strong><span>بطل اتحول</span></div>
+                    <div><strong>24/7</strong><span>مفتوح دايماً</span></div>
+                    <div><strong>+50</strong><span>كلاس أسبوعياً</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- حاسبة الجسم -->
+    <section id="calculator" class="calculator">
+        <div class="container">
+            <h2 class="section-title">حاسبة جسمك الشاملة</h2>
+            <div class="calc-grid">
+                <div class="calc-box">
+                    <h3><i class="fas fa-weight"></i> BMI + سعراتك</h3>
+                    <div class="input-group">
+                        <label>الوزن (كجم)</label>
+                        <input type="number" id="weight" placeholder="70">
+                    </div>
+                    <div class="input-group">
+                        <label>الطول (سم)</label>
+                        <input type="number" id="height" placeholder="175">
+                    </div>
+                    <div class="input-group">
+                        <label>السن</label>
+                        <input type="number" id="age" placeholder="25">
+                    </div>
+                    <div class="input-group">
+                        <label>النوع</label>
+                        <select id="gender">
+                            <option value="male">ذكر</option>
+                            <option value="female">أنثى</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>مستوى النشاط</label>
+                        <select id="activity">
+                            <option value="1.2">قليل الحركة</option>
+                            <option value="1.375">تمرين 1-3 أيام</option>
+                            <option value="1.55">تمرين 3-5 أيام</option>
+                            <option value="1.725">تمرين 6-7 أيام</option>
+                            <option value="1.9">تمرين مرتين يومياً</option>
+                        </select>
+                    </div>
+                    <button id="calc-btn" class="btn-primary">احسب دلوقتي</button>
+                    <div id="calc-result" class="calc-result"></div>
+                </div>
+
+                <div class="hiit-timer">
+                    <h3><i class="fas fa-stopwatch"></i> مؤقت HIIT</h3>
+                    <div class="timer-display" id="timer-display">00:30</div>
+                    <div class="timer-controls">
+                        <button id="start-timer" class="btn-primary">ابدأ</button>
+                        <button id="reset-timer" class="btn-secondary">ريست</button>
+                    </div>
+                    <div class="timer-presets">
+                        <button data-time="30">30 ثانية</button>
+                        <button data-time="45">45 ثانية</button>
+                        <button data-time="60">60 ثانية</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- جدول AI -->
+    <section id="ai-plan" class="ai-plan">
+        <div class="container">
+            <h2 class="section-title">خطة تمرينك بالذكاء الاصطناعي</h2>
+            <div class="ai-box">
+                <div class="ai-inputs">
+                    <select id="ai-goal">
+                        <option value="">هدفك ايه؟</option>
+                        <option value="bulk">تضخيم عضلي</option>
+                        <option value="cut">تنشيف وخسارة دهون</option>
+                        <option value="fit">لياقة عامة</option>
+                        <option value="strength">قوة بدنية</option>
+                    </select>
+                    <select id="ai-days">
+                        <option value="">كام يوم في الأسبوع؟</option>
+                        <option value="3">3 أيام</option>
+                        <option value="4">4 أيام</option>
+                        <option value="5">5 أيام</option>
+                        <option value="6">6 أيام</option>
+                    </select>
+                    <select id="ai-level">
+                        <option value="">مستواك؟</option>
+                        <option value="beginner">مبتدئ</option>
+                        <option value="intermediate">متوسط</option>
+                        <option value="advanced">متقدم</option>
+                    </select>
+                    <button id="generate-plan" class="btn-primary">طلعلي الخطة <i class="fas fa-robot"></i></button>
+                </div>
+                <div id="ai-result" class="ai-result"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الكلاسات -->
+    <section id="classes" class="classes">
+        <div class="container">
+            <h2 class="section-title">كلاسات اليوم</h2>
+            <div class="classes-grid" id="classes-grid">
+                <!-- بتتحط من الجافاسكريبت -->
+            </div>
+        </div>
+    </section>
+
+    <!-- المتجر -->
+    <section id="shop" class="shop">
+        <div class="container">
+            <h2 class="section-title">بروتين بار & مكملات</h2>
+            <div class="shop-grid" id="shop-grid">
+                <!-- المنتجات من الجافاسكريبت -->
+            </div>
+            <div class="cart" id="cart">
+                <h3><i class="fas fa-shopping-cart"></i> سلتك: <span id="cart-count">0</span></h3>
+                <div id="cart-items"></div>
+                <div class="cart-total">الإجمالي: <span id="cart-total">0</span> جنيه</div>
+                <button class="btn-primary" id="checkout">اطلب على واتساب</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- العضوية -->
+    <section id="membership" class="membership">
+        <div class="container">
+            <h2 class="section-title">اختار عضويتك</h2>
+            <div class="membership-grid">
+                <div class="member-card">
+                    <h3>BRONZE</h3>
+                    <div class="price">400<span>/شهر</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> دخول الجيم</li>
+                        <li><i class="fas fa-check"></i> خزانة خاصة</li>
+                        <li><i class="fas fa-times"></i> كلاسات جماعية</li>
+                        <li><i class="fas fa-times"></i> مدرب شخصي</li>
+                    </ul>
+                    <button class="btn-secondary">اشترك</button>
+                </div>
+                <div class="member-card featured">
+                    <div class="badge">الأكثر طلباً</div>
+                    <h3>GOLD</h3>
+                    <div class="price">700<span>/شهر</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> دخول الجيم 24/7</li>
+                        <li><i class="fas fa-check"></i> كل الكلاسات</li>
+                        <li><i class="fas fa-check"></i> InBody شهري</li>
+                        <li><i class="fas fa-check"></i> خصم 15% المتجر</li>
+                    </ul>
+                    <button class="btn-primary">اشترك</button>
+                </div>
+                <div class="member-card">
+                    <h3>PLATINUM</h3>
+                    <div class="price">1200<span>/شهر</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> كل مميزات Gold</li>
+                        <li><i class="fas fa-check"></i> مدرب شخصي 8 حصص</li>
+                        <li><i class="fas fa-check"></i> نظام غذائي مخصص</li>
+                        <li><i class="fas fa-check"></i> سبا وجاكوزي</li>
+                    </ul>
+                    <button class="btn-secondary">اشترك</button>
+                </div>
+            </div>
+
+            <!-- بطاقة NFT -->
+            <div class="nft-card" id="nft-card">
+                <h3>بطاقة عضويتك الديجيتال</h3>
+                <div class="card-3d" id="card-3d">
+                    <div class="card-front">
+                        <div class="card-logo">FitZone Pro</div>
+                        <div class="card-name">MOHAMED AHMED</div>
+                        <div class="card-type">GOLD MEMBER</div>
+                        <div class="card-id">#GZ8429</div>
+                    </div>
+                <p>حرك الماوس على البطاقة 👆</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 FitZone Pro. No Pain No Gain 💪</p>
+        </div>
+    </footer>
+
+    <script src="gym-script.js"></script>
+</body>
+</html>
